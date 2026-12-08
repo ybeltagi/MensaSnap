@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.66.0
+Pillow==10.2.0
+# Windows wheels include Tesseract; no separate system installer is required.
+# These builds are linked by the upstream tesserocr project.
+tesserocr @ https://github.com/simonflueckiger/tesserocr-windows_build/releases/download/tesserocr-v2.10.0-tesseract-5.5.2/tesserocr-2.10.0-cp311-cp311-win_amd64.whl ; sys_platform == "win32" and python_version == "3.11"
+tesserocr @ https://github.com/simonflueckiger/tesserocr-windows_build/releases/download/tesserocr-v2.10.0-tesseract-5.5.2/tesserocr-2.10.0-cp312-cp312-win_amd64.whl ; sys_platform == "win32" and python_version == "3.12"
+tesserocr @ https://github.com/simonflueckiger/tesserocr-windows_build/releases/download/tesserocr-v2.10.0-tesseract-5.5.2/tesserocr-2.10.0-cp313-cp313-win_amd64.whl ; sys_platform == "win32" and python_version == "3.13"
+tesserocr==2.10.0 ; sys_platform != "win32"
+# CPU-only PyTorch keeps .venv-lite lean without multi-GB CUDA wheels.
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+# gdown 4.4.0 (required by vietocr 0.3.13) imports pkg_resources, removed in setuptools 82+.
+setuptools>=77.0.3,<81
+vietocr==0.3.13

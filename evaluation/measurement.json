@@ -1,0 +1,98 @@
+{
+  "scope": "Development pilot: four crops from two existing images; not an independent accuracy benchmark.",
+  "engine": "Tesseract LSTM, vie tessdata_best, single text block",
+  "python": "3.11.7",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "model_bytes": 12435550,
+  "engine_startup_seconds": 0.09445300000152201,
+  "weighted_cer": 0.019943019943019943,
+  "weighted_wer": 0.0625,
+  "mean_ocr_seconds": 0.37258624999958556,
+  "cases": [
+    {
+      "id": "sandwiches",
+      "image": "sample_images/menu-3rd.jpg",
+      "crop": [
+        740,
+        1550,
+        1320,
+        1805
+      ],
+      "reference": "Bánh mì chả cá 20k\nBánh mì que chà bông 20k\nBánh mì chà bông xúc xích 20k\nHamburger bò 20k\nBánh mì bò trứng 20k",
+      "hypothesis": "Bánh mì chả cá 20k\nBánh mì que chà bồng 20k\nBánh mì chà bồng xúc xích 20k\nHamburgern bò 20k\nBánh mì bò trứng 20k",
+      "character_errors": 3,
+      "reference_characters": 111,
+      "cer": 0.02702702702702703,
+      "word_errors": 3,
+      "reference_words": 26,
+      "wer": 0.11538461538461539,
+      "seconds": 0.4171447000007902,
+      "detected_lines": 5,
+      "reference_lines": 5
+    },
+    {
+      "id": "coffee",
+      "image": "sample_images/menu-3rd.jpg",
+      "crop": [
+        115,
+        890,
+        575,
+        1070
+      ],
+      "reference": "Đen 15k\nSữa 20k\nBạc xỉu 20k",
+      "hypothesis": "Đen 15k\nSữa 20k\nBạc xỉu 20k",
+      "character_errors": 0,
+      "reference_characters": 27,
+      "cer": 0.0,
+      "word_errors": 0,
+      "reference_words": 7,
+      "wer": 0.0,
+      "seconds": 0.1155503999980283,
+      "detected_lines": 3,
+      "reference_lines": 3
+    },
+    {
+      "id": "soft_drinks",
+      "image": "sample_images/menu-3rd.jpg",
+      "crop": [
+        100,
+        555,
+        570,
+        725
+      ],
+      "reference": "Coca lon 15k\nNước chanh ngọt 13k\nNước suối lạnh 8k",
+      "hypothesis": "Coca lon 15k\nNước chanh ngọT 13k\n„. Nước suối lạnh 8k",
+      "character_errors": 4,
+      "reference_characters": 50,
+      "cer": 0.08,
+      "word_errors": 2,
+      "reference_words": 11,
+      "wer": 0.18181818181818182,
+      "seconds": 0.20345670000097016,
+      "detected_lines": 3,
+      "reference_lines": 3
+    },
+    {
+      "id": "bilingual_small_print",
+      "image": "sample_images/Com-Viet-1-1-1-768x1086.jpg",
+      "crop": [
+        385,
+        365,
+        745,
+        525
+      ],
+      "reference": "15. Bún thịt nướng - 30k\nGrilled pork noodles - 30k\n16. Bún nem nướng - 30k\nGrilled pork sausage plate - 30k\n17. Mì gói bò viên - 30k\nNoodles with beef balls - 30k",
+      "hypothesis": "15. Bún thịt nướng - 30k\nGrilled pork noodles - 30k\n16. Bún nem nướng - 30k\nGrilled pork sausage plate - 30k\n17. Mì gói bò viên - 30k\nNoodles with beef balls - 30k",
+      "character_errors": 0,
+      "reference_characters": 163,
+      "cer": 0.0,
+      "word_errors": 0,
+      "reference_words": 36,
+      "wer": 0.0,
+      "seconds": 0.7541931999985536,
+      "detected_lines": 6,
+      "reference_lines": 6
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sandwiches",
+    "image": "sample_images/menu-3rd.jpg",
+    "crop": [740, 1550, 1320, 1805],
+    "reference": "Bánh mì chả cá 20k\nBánh mì que chà bông 20k\nBánh mì chà bông xúc xích 20k\nHamburger bò 20k\nBánh mì bò trứng 20k"
+  },
+  {
+    "id": "coffee",
+    "image": "sample_images/menu-3rd.jpg",
+    "crop": [115, 890, 575, 1070],
+    "reference": "Đen 15k\nSữa 20k\nBạc xỉu 20k"
+  },
+  {
+    "id": "soft_drinks",
+    "image": "sample_images/menu-3rd.jpg",
+    "crop": [100, 555, 570, 725],
+    "reference": "Coca lon 15k\nNước chanh ngọt 13k\nNước suối lạnh 8k"
+  },
+  {
+    "id": "bilingual_small_print",
+    "image": "sample_images/Com-Viet-1-1-1-768x1086.jpg",
+    "crop": [385, 365, 745, 525],
+    "reference": "15. Bún thịt nướng - 30k\nGrilled pork noodles - 30k\n16. Bún nem nướng - 30k\nGrilled pork sausage plate - 30k\n17. Mì gói bò viên - 30k\nNoodles with beef balls - 30k"
+  }
+]
